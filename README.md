@@ -23,6 +23,8 @@ A DIY Matter-compatible temperature and humidity sensor built with an ESP32 DevK
 
 Place the 4.7kΩ resistor between the **DATA** pin and **3.3V**. This pull-up is required for the single-wire protocol the DHT22 uses — without it you'll get intermittent read failures.
 
+![Wiring Diagram](wiring_diagram.png)
+
 ---
 
 ## Arduino IDE Setup
